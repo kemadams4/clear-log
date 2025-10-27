@@ -1,0 +1,13 @@
+project_id = "wqebgewlidmlsxehtswe"
+
+[functions.submit-record]
+verify_jwt = false
+
+[functions.get-records]
+verify_jwt = false
+
+[functions.create-topic]
+verify_jwt = false
+
+[functions.verify-signatures]
+verify_jwt = false
